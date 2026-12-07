@@ -1,6 +1,6 @@
 ---
 name: repo-review
-description: Review a public GitHub repo the way a maintainer would: clone it, verify the claimed version and tags, count tests from the source, run the full suite, grep the claimed features in code, and check the README install commands against PyPI/npm. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when someone asks for a review, a re-review after fixes, or a pre-submission check of an open-source repo.
+description: "Review a public GitHub repo the way a maintainer would: clone it, verify the claimed version and tags, count tests from the source, run the full suite, grep the claimed features in code, and check the README install commands against PyPI/npm. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when someone asks for a review, a re-review after fixes, or a pre-submission check of an open-source repo."
 ---
 
 # Repo review
